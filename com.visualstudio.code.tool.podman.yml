@@ -28,6 +28,7 @@ modules:
         commit: 3471162efb28760529d852706c493c29245def6d
         x-checker-data:
           type: json
+          is-main-source: true
           url: https://api.github.com/repos/containers/podman/releases/latest
           tag-query: .tag_name
           timestamp-query: .published_at
